@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/calculadora1.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <header class="container">
+        <h1>Calculadora Melhorzinha</h1>
+        <div class="botoes">
+        Numero 1: <br>
+        <input type="number" id="num1" placeholder="Digite o primeiro numero">
+        Numero 2: <br>
+        <input type="number" id="num2" placeholder="Digite o segundo numero">
+        </div>
+        <div class="botoes2">
+        <button onclick="VerificarMaior()">Verificar 1 Maior que 2</button>
+        <button onclick="VerificarMultiplo()">Verificar se o Primeiro é multiplo do Segundo</button>
+        <button onclick="VerificarIgualdade()">Verificar se Ambos são Iguais</button>
+        <button onclick="VerificarSomaParImpar()">Verificar a soma dos dois é par ou impar</button>
+        <button onclick="VerificarSomaMaiorQue10()">Verificar se a soma dos dois é Maior que 10</button>
+        <button onclick="VerificarSomaImparPar()">Verificar se a soma dos dois é impar e o segunda é par</button>
+        <button onclick="VerificarImparPar()">Verificar se o primeiro é impar e o segunda é par</button>
+        <button onclick="VerificarNegativo()">Verificar se o primeiro é negativo</button>
+        </div>
+        <div class="resultado">
+        <p id="resultado">
+        Resultado:
+        </p>
+        </div>
+    </header>
+</body>
+</html>
